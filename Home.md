@@ -22,7 +22,9 @@ First, make a backup of your firmware. Fill in: Address: 0x08000000 Size: 0x2000
 
 Then select Open File tab and select the .bin you downloaded from this repository. Finally press "Download". Wait for the process to finish. Disconnect and power cycle the radio. Enjoy OpenI6X.
 
+## Upgrading already installed firmware
 
+The process is the same, but you don't need to open the radio and jump the pads. Just push both horizontal trims to the center while turning on the radio.
 
 
 
