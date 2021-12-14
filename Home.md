@@ -20,6 +20,8 @@ First, make a backup of your firmware. Fill in: Address: 0x08000000 Size: 0x2000
 
 ![](https://github.com/OpenI6X/opentx/raw/master/doc/flysky/stm32cubeprogrammer.jpg)
 
+Keep in mind that your settings won't be backed up and will be lost.
+
 Once you've saved the backup .bin, select Open File tab and select the .bin you downloaded from this repository. Finally press "Download". Wait for the process to finish. Disconnect and power cycle the radio. Don't forget to remove the jump on R53. Enjoy OpenI6X.
 
 ## Upgrading already installed firmware
