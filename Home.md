@@ -8,7 +8,7 @@ Note that you cannot use the Flysky updater for this task. The easiest way to fl
 
 First you will need to install the [STM32CubeProgrammer](https://www.st.com/en/development-tools/stm32cubeprog.html) in your computer.
 
-To enter DFU mode for the first time you will need open the radio and jump two pads labeled R53:
+To enter DFU mode for the first time you will need to open the radio and jump two pads labeled R53:
 
 ![](https://github.com/OpenI6X/opentx/raw/master/doc/flysky/dfu_jump_r53.jpg)
 
