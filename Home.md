@@ -1,6 +1,6 @@
 Welcome to the OpenI6X wiki!
 
-### Flashing your radio
+# Flashing your radio
 
 Note that you cannot use the Flysky updater for this task. The easiest way to flash the radio is by means of the DFU bootloader, embedded in the microprocessor. This method doesn't need additional hardware.
 
