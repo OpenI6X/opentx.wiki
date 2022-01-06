@@ -10,4 +10,6 @@
 `sudo st-flash write <file_to_flash>.bin 0x08000000`
 
 ### Debug serial port
+Located @PA9 pin
+
 `sudo cat /dev/ttyUSB0 115200`
