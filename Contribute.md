@@ -9,5 +9,5 @@
 ### Flash
 `sudo st-flash write <file_to_flash>.bin 0x08000000`
 
-### Debug tty:
+### Debug serial port
 `sudo cat /dev/ttyUSB0 115200`
