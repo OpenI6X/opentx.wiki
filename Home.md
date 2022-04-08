@@ -6,8 +6,6 @@ Note that you cannot use the Flysky updater for this task. The easiest way to fl
 
 ## First time DFU (coming from original firmware)
 
-First you will need to install the [STM32CubeProgrammer](https://www.st.com/en/development-tools/stm32cubeprog.html) in your computer.
-
 To enter DFU mode for the first time you will need to open the radio and jump two pads labeled R53:
 
 ![](https://github.com/OpenI6X/opentx/raw/master/doc/flysky/dfu_jump_r53.jpg)
@@ -22,6 +20,9 @@ Connect the radio to the computer with the provided USB cable and turn it on. A 
 4. Click "next" and "Start flashing". Wait for the whole process to finish. Done!
 
 ### Alternatively flash using STM32 CubeProgrammer
+
+First you will need to install the [STM32CubeProgrammer](https://www.st.com/en/development-tools/stm32cubeprog.html) in your computer.
+
 Open the STM32 CubeProgrammer. Select USB in the dropdown from the right, then press Connect.
 
 First, make a backup of your firmware. Fill in: Address: 0x08000000 Size: 0x20000, then press Read, then Save As...
