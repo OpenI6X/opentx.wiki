@@ -14,6 +14,14 @@ To enter DFU mode for the first time you will need to open the radio and jump tw
 
 Connect the radio to the computer with the provided USB cable and turn it on. A new device will appear called "STM32 BOOTLOADER".
 
+### Flash using EdgeTX buddy webpage
+
+1. Go to https://buddy.edgetx.org
+2. Choose "Local file" and drag'n'drop .bin file.
+3. Click "Flash via USB" and choose STM32 BOOTLOADER device.
+4. Click "next" and "Start flashing". Wait for the whole process to finish. Done!
+
+### Alternatively flash using STM32 CubeProgrammer
 Open the STM32 CubeProgrammer. Select USB in the dropdown from the right, then press Connect.
 
 First, make a backup of your firmware. Fill in: Address: 0x08000000 Size: 0x20000, then press Read, then Save As...
