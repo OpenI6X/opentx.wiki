@@ -19,6 +19,9 @@ Connect the radio to the computer with the provided USB cable and turn it on. A 
 3. Click "Flash via USB" and choose STM32 BOOTLOADER device.
 4. Click "next" and "Start flashing". Wait for the whole process to finish. Done!
 
+### Flashing on linux
+`dfu-util -s 0x08000000 -a 0 -D firmware.bin`
+
 ### Alternatively flash using STM32 CubeProgrammer
 
 First you will need to install the [STM32CubeProgrammer](https://www.st.com/en/development-tools/stm32cubeprog.html) in your computer.
