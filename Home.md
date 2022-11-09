@@ -20,7 +20,7 @@ Connect the radio to the computer with the provided USB cable and turn it on. A 
 4. Click "next" and "Start flashing". Wait for the whole process to finish. Done!
 
 ### Flashing on linux
-`dfu-util -s 0x08000000 -a 0 -D firmware.bin`
+`dfu-util -s 0x08000000:leave -a 0 -D firmware.bin`
 
 ### Alternatively flash using STM32 CubeProgrammer/Geehy DFUProgrammer
 
