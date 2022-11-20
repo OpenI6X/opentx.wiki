@@ -23,9 +23,9 @@
 `docker run --rm -it -e "BOARD_NAME=I6X" -e "CMAKE_FLAGS=PCB=I6X HELI=NO GVARS=NO LUA_COMPILER=NO MULTIMODULE=NO PCBI6X_ELRSV3=NO DEBUG=YES" -v $PWD:/opentx vitass/opentx-fw-build`
 
 #### Images to use:
-**vitass/opentx-fw-build** - to compile using GCC 4.7, needs some adjustments, remove `-flto` and `--no-warn-rwx-segments` and maybe some others?
+`vitass/opentx-fw-build` - to compile using GCC 4.7, needs some adjustments, remove `-flto` and `--no-warn-rwx-segments` and maybe some others?
 
-**ajjjjjjjj/opentx-docker-i6x** - to compile using GCC 12.2 with LTO, this is current default.
+`ajjjjjjjj/opentx-docker-i6x` - to compile using GCC 12.2 with LTO, this is current default.
 
 ### Flash
 `sudo st-flash write <file_to_flash>.bin 0x08000000`
