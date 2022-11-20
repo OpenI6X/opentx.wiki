@@ -3,13 +3,35 @@
 
 ![ST-Link pinout](https://raw.githubusercontent.com/marianomd/opentx/2.3_M0/doc/flysky/flysky-i6x%20st-link%20pinout%20small.png)
 
+### Build time options
+
+
+| Option                 | Values                               | Description                                                               |
+|------------------------|--------------------------------------|---------------------------------------------------------------------------|
+| `PCBI6X_ELRSV3`        | `NO`/`YES`                           | Enable ExpressLRS  config tool                                            |
+| `PCBI6X_USB_VBUS`      | `NO`/`YES`                           | Removes Radio Setup `USB Detect` option if you have USB_VBUS mod          |
+| `PCBI6X_BACKLIGHT_MOD` | `NO`/`YES`                           | Adds Radio Setup `Brightness` option if you have backlight brightness mod |
+| `PCBI6X_USB_MSD`       | `NO`/`YES`                           | Enables USB Mass Storage mode. Currently forced to `YES` in CmakeList.txt |
+| `AFHDS2A_LQI_CH`       | 1-17                                 | Injects RSSI at channel, default: 17                                      |
+| `PPM_UNIT`             | `US`/`PERCENT_PREC0`/`PERCENT_PREC1` | Channel value unit                                                        |
+| `DEBUG`                | `NO`/`YES`                           | Enable DEBUG serial output                                                |
+| `GVARS`                | `NO`/`YES`                           | Enable Global Variables                                                   |
+| `HELI`                 | `NO`/`YES`                           | Enable Heli menu                                                          |
+
+
 ### Compile
-`docker run --rm -it -e "BOARD_NAME=I6X" -e "CMAKE_FLAGS=PCB=I6X HELI=NO GVARS=NO LUA_COMPILER=NO MULTIMODULE=NO PCBI6X_ELRSV2=NO DEBUG=YES" -v $PWD:/opentx vitass/opentx-fw-build`
+`docker run --rm -it -e "BOARD_NAME=I6X" -e "CMAKE_FLAGS=PCB=I6X HELI=NO GVARS=NO LUA_COMPILER=NO MULTIMODULE=NO PCBI6X_ELRSV3=NO DEBUG=YES" -v $PWD:/opentx vitass/opentx-fw-build`
+
+#### Images to use:
+**vitass/opentx-fw-build** - to compile using GCC 4.7, needs some adjustments, remove `-flto` and `--no-warn-rwx-segments` and maybe some others?
+
+**ajjjjjjjj/opentx-docker-i6x** - to compile using GCC 12.2 with LTO, this is current default.
 
 ### Flash
 `sudo st-flash write <file_to_flash>.bin 0x08000000`
 
 ### Debug serial port
-Located @PA9 pin
+Located at `PA9` TX,`PA10` RX pins.
 
+I recommend CuteCom or:
 `sudo cat /dev/ttyUSB0 115200`
