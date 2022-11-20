@@ -28,7 +28,9 @@
 `ajjjjjjjj/opentx-docker-i6x` - to compile using GCC 12.2 with LTO, this is current default.
 
 ### Flash
-`sudo st-flash write <file_to_flash>.bin 0x08000000`
+ST-Link: `sudo st-flash write <file_to_flash>.bin 0x08000000`
+
+USB DFU Mode: `dfu-util -a0 -s 0x08000000:leave -d 0483:df11 -D <file_to_flash>.bin`
 
 ### Debug serial port
 Located at `PA9` TX,`PA10` RX pins.
