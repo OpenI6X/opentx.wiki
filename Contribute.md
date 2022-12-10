@@ -24,9 +24,9 @@
 
 Images to use:
 
-`vitass/opentx-fw-build` - to compile using GCC 4.7, needs some adjustments, remove `-flto` and `--no-warn-rwx-segments` and maybe some others?
-
 `ajjjjjjjj/opentx-docker-i6x` - to compile using GCC 12.2 with LTO, this is current default.
+
+`vitass/opentx-fw-build` - to compile older versions (1.8.0 and older) using GCC 4.7.
 
 ### Flash
 ST-Link: `sudo st-flash write <file_to_flash>.bin 0x08000000`
