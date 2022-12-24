@@ -22,11 +22,11 @@ Connect the radio to the computer with the provided USB cable and turn it on. A 
 ### Flashing on linux
 `dfu-util -s 0x08000000:leave -a 0 -D firmware.bin`
 
-### Alternatively flash using STM32 CubeProgrammer/Geehy DFUProgrammer
+### Alternatively flash using STM32 CubeProgrammer/Geehy DFUProgrammer/QMK Toolbox
 
-In case of STM32 MCU, first you will need to install the [STM32CubeProgrammer](https://www.st.com/en/development-tools/stm32cubeprog.html) in your computer.
-
-In case of APM32 MCU, first you will need to install the [Geehy DFUDriver & DFUProgrammer](https://www.geehy.com/support/apm32/?id=383) in your computer.
+In case of STM32 MCU, first you will need to install the [STM32CubeProgrammer](https://www.st.com/en/development-tools/stm32cubeprog.html) in your computer.<br>
+In case of APM32 MCU install the [Geehy DFUDriver & DFUProgrammer](https://www.geehy.com/support/apm32/?id=383).<br>
+You may also try to use [QMK Toolbox](https://github.com/qmk/qmk_toolbox).
 
 Open the STM32 CubeProgrammer. Select USB in the dropdown from the right, then press Connect.
 
