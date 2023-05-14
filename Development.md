@@ -10,7 +10,6 @@
 |------------------------|--------------------------------------|---------------------------------------------------------------------------|
 | `PCBI6X_ELRSV3`        | `NO`/`YES`                           | Enable ExpressLRS  config tool                                            |
 | `PCBI6X_INAV`          | `NO`/`YES`                           | Enable INAV Lite radar screen                                             
-|
 | `PCBI6X_USB_VBUS`      | `NO`/`YES`                           | Removes main screen popup `USB Connect` option if you have USB_VBUS mod          |
 | `PCBI6X_BACKLIGHT_MOD` | `NO`/`YES`                           | Adds Radio Setup `Brightness` option if you have backlight brightness mod |
 | `PCBI6X_USB_MSD`       | `NO`/`YES`                           | Enables USB Mass Storage mode. Currently forced to `YES` in CmakeList.txt |
