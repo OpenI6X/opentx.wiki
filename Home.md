@@ -14,19 +14,20 @@ Connect the radio to the computer with the provided USB cable and turn it on. A 
 
 ### Flash using EdgeTX buddy webpage
 
-1. Go to https://buddy.edgetx.org
-2. Choose "Local file" and drag'n'drop .bin file.
-3. Click "Flash via USB" and choose STM32 BOOTLOADER device.
-4. Click "next" and "Start flashing". Wait for the whole process to finish. Done!
+1. Enter DFU mode.
+2. Go to https://buddy.edgetx.org
+3. Choose "Local file" and drag'n'drop .bin file.
+4. Click "Flash via USB" and choose STM32 BOOTLOADER device.
+5. Click "next" and "Start flashing". Wait for the whole process to finish. Done!
 
 ### Flashing on linux
 `dfu-util -s 0x08000000:leave -a 0 -D firmware.bin`
 
 ### Alternatively flash using STM32 CubeProgrammer/Geehy DFUProgrammer/QMK Toolbox
 
-In case of STM32 MCU, first you will need to install the [STM32CubeProgrammer](https://www.st.com/en/development-tools/stm32cubeprog.html) in your computer.<br>
-In case of APM32 MCU install the [Geehy DFUDriver & DFUProgrammer](https://www.geehy.com/support/apm32/?id=383).<br>
-You may also try to use [QMK Toolbox](https://github.com/qmk/qmk_toolbox).
+- In case of STM32 MCU, first you will need to install the [STM32CubeProgrammer](https://www.st.com/en/development-tools/stm32cubeprog.html) in your computer.<br>
+- In case of APM32 MCU install the [Geehy DFUDriver & DFUProgrammer](https://www.geehy.com/support/apm32/?id=383).<br>
+- You may also try to use [QMK Toolbox](https://github.com/qmk/qmk_toolbox).
 
 Open the STM32 CubeProgrammer. Select USB in the dropdown from the right, then press Connect.
 
