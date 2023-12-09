@@ -55,3 +55,5 @@ Connection:
 PC11  <----> Gimbal TX
 GND <----> GND
 ```
+See also: https://github.com/EdgeTX/edgetx/wiki/Flysky-Hall-Sticks-Mod
+
