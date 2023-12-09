@@ -1,1 +1,1 @@
-https://github.com/OpenI6X/opentx/wiki/OpenI6X-Wiki
+OpenI6X
