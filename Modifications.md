@@ -1,3 +1,9 @@
+## Table of contents
+- [All optional hardware connections](#all-optional-hardware-connections)
+- [ExpressLRS/Crossfire](#ExpressLRS/Crossfire)
+- [Adjustable backlight level](#adjustable-backlight-level)
+- [DFPlayer](#dfplayer)
+
 ## All optional hardware connections
 
 | PCB Pad    | Function                                                      |
