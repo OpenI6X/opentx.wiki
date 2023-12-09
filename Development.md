@@ -16,7 +16,7 @@
 | ~~`PCBI6X_BACKLIGHT_MOD`~~ | ~~`NO`/`YES`~~                          | ~~Adds support for for backlight mod.~~ Always enabled. (Since 1.11.0+) |
 | `PCBI6X_USB_MSD`       | `NO`/`YES`                           | Enables USB Mass Storage mode. Currently forced to `YES` in CmakeList.txt |
 | `AFHDS2A_LQI_CH`       | 1-17                                 | Injects RSSI at channel, default: 17                                      |
-| `CRSF_UNINVERTED`      | `NO`/`YES`                           | Disbale inversion of CRSF port, useful if you want to use ExpressLRS RX as TX option.                                     |
+| `CRSF_UNINVERTED`      | `NO`/`YES`                           | Disbale inversion of CRSF port, useful if you want to use ExpressLRS RX as TX option.(Since 1.11.0+)                 |
 | `PPM_UNIT`             | `US`/`PERCENT_PREC0`/`PERCENT_PREC1` | Channel value unit                                                        |
 | `DEBUG`                | `NO`/`YES`                           | Enable DEBUG serial output                                                |
 | `GVARS`                | `NO`/`YES`                           | Enable Global Variables                                                   |
