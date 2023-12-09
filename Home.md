@@ -2,4 +2,4 @@
 - [Flashing & Upgrading](https://github.com/OpenI6X/opentx/wiki/Flashing-&-Upgrading) - How to flash from original firmware and update to newer version.
 - [Modifications](https://github.com/OpenI6X/opentx/wiki/Modifications) - How to add external ExpressLRS module, DFPlayer and other mods.
 
-
+If you see something is missing, create an issue or let me know on discord.
