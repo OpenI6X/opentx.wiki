@@ -1,3 +1,16 @@
+## All optional hardware connections
+
+| PCB Pad    | Function                                                      |
+|------------|---------------------------------------------------------------|
+| `TX2`      | S.Port (CRSF) - required to connect ExpressLRS module         |
+| `PA9`      | AUX Serial port TX - Telemetry mirror                         |
+| `PA10`     | AUX Serial port RX - SBUS Trainer                             |
+| `PA15`     | USB connection detection                                      |
+| `PC13`     | External module power control (was `PC9` up to OpenI6X 1.5.0) |
+| `PC9`+`BL` | Wiring those together allows for adjustable backlight         |
+
+![hw](https://github.com/OpenI6X/opentx/raw/master/doc/flysky/openi6x_hardware.jpeg?raw=true)
+
 ## ExpressLRS/Crossfire
 
 Connection:
