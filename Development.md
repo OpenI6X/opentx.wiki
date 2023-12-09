@@ -59,8 +59,8 @@ Channel 7: TX2, TX3, TX4    // - not used -
 Exposed PADS
 -------------------------------------
 
-PA9     USART1_TX (AUX Serial)
-PA10    USART1_RX (AUX Serial)
+PA9     USART1_TX (AUX Serial TX)
+PA10    USART1_RX (AUX Serial RX)
 
 PB8     TIM16_CH1, I2C1_SCL
 PB9     TIM17_CH1, I2C1_SDA
@@ -69,8 +69,8 @@ PD5     USART2_TX (Telemetry)
 PA15    USART2_RX, wire with 1k resistor for TX2 DMA possibility?
 
 PC9     TIM3_CH4 (Backlight PWM)
-PC10    USART3/4_TX (AUX2 Serial)
-PC11    USART3/4_RX (AUX2 Serial)
+PC10    USART3/4_TX (AUX3 TX - DFPlayer)
+PC11    USART3/4_RX (AUX4 RX - FS-HZCZ03-ADJ Gimbal)
 PC12    no useful AF
 PC13    no AF, USB VBUS detection
 PC14    no AF, DFPLAYER BUSY
