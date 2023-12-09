@@ -48,7 +48,7 @@ Tested DFPlayers:
 - GD3200D - OK,
 - MH2024K-24SS - laggy, about 650ms delay, cannot keep up with timer count down, not recommended,
 
-## FlySky [FS-HZCZ03-ADJ](https://www.flysky-cn.com/hzczspecifications) gimbal
+## FlySky FS-HZCZ03-ADJ Gimbal
 
 Connection:
 ```
