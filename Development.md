@@ -1,10 +1,8 @@
-## Info for developers
-### ST-Link pinout 
+## ST-Link pinout 
 
 ![ST-Link pinout](https://raw.githubusercontent.com/marianomd/opentx/2.3_M0/doc/flysky/flysky-i6x%20st-link%20pinout%20small.png)
 
-### Build time options
-
+## Build time options
 
 | Option                 | Values                               | Description                                                               |
 |------------------------|--------------------------------------|---------------------------------------------------------------------------|
@@ -22,8 +20,7 @@
 | `GVARS`                | `NO`/`YES`                           | Enable Global Variables                                                   |
 | `HELI`                 | `NO`/`YES`                           | Enable Heli menu                                                          |
 
-
-### Compile
+## Compile
 `docker run --rm -it -e "BOARD_NAME=i6x" -e "CMAKE_FLAGS=PCB=I6X HELI=NO GVARS=YES LUA_COMPILER=NO MULTIMODULE=NO PCBI6X_ELRSV3=NO DEBUG=NO" -v ${PWD}:/opentx ajjjjjjjj/opentx-docker-i6x`
 
 Images to use:
@@ -32,13 +29,79 @@ Images to use:
 
 `vitass/opentx-fw-build` - to compile older versions (1.8.0 and older) using GCC 4.7.
 
-### Flash
+## Flash
 ST-Link: `sudo st-flash write <file_to_flash>.bin 0x08000000`
 
 USB DFU Mode: `dfu-util -a0 -s 0x08000000:leave -d 0483:df11 -D <file_to_flash>.bin`
 
-### Debug serial port
+## Debug serial port
 Located at `PA9` TX,`PA10` RX pins.
 
 I recommend CuteCom or:
 `sudo cat /dev/ttyUSB0 115200`
+
+## STM32F072 Used peripherals and pin mapping
+```
+-------------
+DMA
+-------------
+
+Channel 1: ADC              // ADC
+Channel 2: TX1, TX3         // AUX Serial TX (USART1)
+Channel 3: RX1, RX3         // AUX Serial RX (USART1)
+Channel 4: TX1, TX2         // Telemetry DMA (TX2) (USART2), can be reused for A7105 SPI1 TX
+Channel 5: RX1, RX2         // - not used - CRSF RX, A7105 SPI1 RX?
+Channel 6: RX2, RX3, RX4    // AUX4 Serial RX (USART4)
+Channel 7: TX2, TX3, TX4    // - not used -
+
+
+-------------------------------------
+Exposed PADS
+-------------------------------------
+
+PA9     USART1_TX (AUX Serial)
+PA10    USART1_RX (AUX Serial)
+
+PB8     TIM16_CH1, I2C1_SCL
+PB9     TIM17_CH1, I2C1_SDA
+
+PD5     USART2_TX (Telemetry)
+PA15    USART2_RX, wire with 1k resistor for TX2 DMA possibility?
+
+PC9     TIM3_CH4 (Backlight PWM)
+PC10    USART3/4_TX (AUX2 Serial)
+PC11    USART3/4_RX (AUX2 Serial)
+PC12    no useful AF
+PC13    no AF, USB VBUS detection
+PC14    no AF, DFPLAYER BUSY
+PC15    no AF
+
+PD0     SPI2_NSS, I2S2_WS, CAN_RX       // slave select
+PD1     SPI2_SCK, I2S2_CK, CAN_TX       // clock
+PD3     SPI2_MISO, I2S2_MCK, USART2_CTS // out
+PD4     SPI2_MOSI, I2S2_SD, USART2_RTS  // in
+PD11    no useful AF
+
+TX4     USART3/4_TX (AUX3 Serial TX)
+RX4     USART3/4_RX (AUX4 Serial RX)
+
+-------------------------------------
+Timers
+-------------------------------------
+
+TIM1    Buzzer PWM
+TIM2    -
+TIM3    BACKLIGHT_TIMER PWM
+TIM6    STM32F0 delays
+TIM7    TIMER_2MHz
+TIM14   INTERRUPT_xMS
+TIM15   PPM (External module) + Trainer
+TIM16   Internal RF
+TIM17   MIXER_SCHEDULER
+
+---
+NVIC priorities
+---
+
+Cortex-M0 have only 2-bits NVIC priorities: 0-3 instead of 0-7, 7 works as 3 (OK), 6 works as 2 (not sure if OK).
+```
