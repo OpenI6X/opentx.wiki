@@ -9,7 +9,7 @@
 ![hw](https://github.com/OpenI6X/opentx/raw/master/doc/flysky/openi6x_hardware.jpeg?raw=true)
 | PCB Pad    | Function                                                      |
 |------------|---------------------------------------------------------------|
-| `TX2`      | S.Port (CRSF) - required to connect ExpressLRS module         |
+| `TX2`      | S.Port (CRSF) - required to connect ExpressLRS/Crossfire module         |
 | `PA9`      | AUX Serial port TX - Telemetry mirror                         |
 | `PA10`     | AUX Serial port RX - SBUS Trainer                             |
 | `PA15`     | USB connection detection                                      |
