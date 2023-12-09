@@ -43,6 +43,8 @@ TX4  <----> DFPlayer RX
 PC14 <----> DFPlayer BUSY
 GND <----> GND
 ```
+Requires copying soundpack files directly to SDCard root catalog sorted by filenames order. Copying order is important!
+
 Tested DFPlayers:
 - AB22A795251 - OK,
 - GD3200D - OK,
