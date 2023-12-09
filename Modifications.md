@@ -3,6 +3,7 @@
 - [ExpressLRS/Crossfire](#ExpressLRSCrossfire)
 - [Adjustable backlight level](#adjustable-backlight-level)
 - [DFPlayer](#dfplayer)
+- [FlySky FS-HZCZ03-ADJ Gimbal](#flysky-fs-hzcz03-adj-gimbal)
 
 ## All optional hardware connections
 
@@ -46,3 +47,11 @@ Tested DFPlayers:
 - AB22A795251 - OK,
 - GD3200D - OK,
 - MH2024K-24SS - laggy, about 650ms delay, cannot keep up with timer count down, not recommended,
+
+## FlySky [FS-HZCZ03-ADJ](https://www.flysky-cn.com/hzczspecifications) gimbal
+
+Connection:
+```
+PC11  <----> Gimbal TX
+GND <----> GND
+```
