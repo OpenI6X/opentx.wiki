@@ -1,6 +1,6 @@
 ## Table of contents
 - [All optional hardware connections](#all-optional-hardware-connections)
-- [ExpressLRS/Crossfire](#ExpressLRS/Crossfire)
+- [ExpressLRS/Crossfire](#ExpressLRSCrossfire)
 - [Adjustable backlight level](#adjustable-backlight-level)
 - [DFPlayer](#dfplayer)
 
