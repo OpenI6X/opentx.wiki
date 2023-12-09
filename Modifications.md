@@ -44,6 +44,7 @@ PC14 <----> DFPlayer BUSY
 GND <----> GND
 ```
 Requires copying soundpack files directly to SDCard root catalog sorted by filenames order. Copying order is important!
+
 You can add 9 custom sounds under names:
 ```
 0272_custm1.wav
