@@ -78,8 +78,8 @@ PD3     SPI2_MISO, I2S2_MCK, USART2_CTS // out
 PD4     SPI2_MOSI, I2S2_SD, USART2_RTS  // in
 PD11    no useful AF
 
-TXD4     USART3/4_TX (AUX3 Serial TX - DFPlayer)
-RXD4     USART3/4_RX (AUX4 Serial RX - FS-HZCZ03-ADJ Gimbal)
+TXD4    USART3/4_TX (AUX3 Serial TX - DFPlayer)
+RXD4    USART3/4_RX (AUX4 Serial RX - FS-HZCZ03-ADJ Gimbal)
 
 -------------------------------------
 Timers
