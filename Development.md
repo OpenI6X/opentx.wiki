@@ -41,9 +41,9 @@ Located at `PA9` TX,`PA10` RX pins.
 
 ## STM32F072 Used peripherals and pin mapping
 ```
--------------
+-------------------------------------
 DMA
--------------
+-------------------------------------
 
 Channel 1: ADC              // ADC
 Channel 2: TX1, TX3         // - not used - AUX Serial TX (USART1)
@@ -96,9 +96,9 @@ TIM15   PPM (External module) + Trainer
 TIM16   Internal RF
 TIM17   MIXER_SCHEDULER
 
----
+-------------------------------------
 NVIC priorities
----
+-------------------------------------
 
 Cortex-M0 have only 2-bits NVIC priorities: 0-3 instead of 0-7, 7 works as 3 (OK), 6 works as 2 (not sure if OK).
 ```
