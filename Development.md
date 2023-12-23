@@ -25,7 +25,7 @@
 
 Images to use:
 
-`ajjjjjjjj/opentx-docker-i6x` - to compile using GCC 12.2 with LTO, this is current default.
+`ajjjjjjjj/opentx-docker-i6x` - to compile using recent GCC version with LTO, this is current default.
 
 `vitass/opentx-fw-build` - to compile older versions (1.8.0 and older) using GCC 4.7.
 
