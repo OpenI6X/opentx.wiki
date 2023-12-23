@@ -39,7 +39,7 @@ Wire `PC9` and `BL` pads together.
 
 Connection:
 ```
-TX4  <----> DFPlayer RX
+TXD4  <----> DFPlayer RX
 PC14 <----> DFPlayer BUSY
 GND <----> GND
 ```
@@ -66,7 +66,7 @@ Tested DFPlayers:
 
 Connection:
 ```
-PC11  <----> Gimbal TX
+RXD4  <----> Gimbal TX
 GND <----> GND
 ```
 See also: https://github.com/EdgeTX/edgetx/wiki/Flysky-Hall-Sticks-Mod
