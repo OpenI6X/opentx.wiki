@@ -53,7 +53,6 @@ Channel 5: RX1, RX2         // - not used - CRSF RX, A7105 SPI1 RX?
 Channel 6: RX2, RX3, RX4    // AUX4 Serial RX (USART4)
 Channel 7: TX2, TX3, TX4    // - not used -
 
-
 -------------------------------------
 Exposed PADS
 -------------------------------------
