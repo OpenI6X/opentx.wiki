@@ -37,8 +37,7 @@ USB DFU Mode: `dfu-util -a0 -s 0x08000000:leave -d 0483:df11 -D <file_to_flash>.
 ## Debug serial port
 Located at `PA9` TX,`PA10` RX pins.
 
-I recommend CuteCom or:
-`sudo cat /dev/ttyUSB0 115200`
+`# sudo cat /dev/ttyUSB0 115200`
 
 ## STM32F072 Used peripherals and pin mapping
 ```
