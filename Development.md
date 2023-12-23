@@ -47,7 +47,7 @@ DMA
 -------------
 
 Channel 1: ADC              // ADC
-Channel 2: TX1, TX3         // AUX Serial TX (USART1)
+Channel 2: TX1, TX3         // - not used - AUX Serial TX (USART1)
 Channel 3: RX1, RX3         // AUX Serial RX (USART1)
 Channel 4: TX1, TX2         // Telemetry DMA (TX2) (USART2), can be reused for A7105 SPI1 TX
 Channel 5: RX1, RX2         // - not used - CRSF RX, A7105 SPI1 RX?
@@ -66,11 +66,9 @@ PB8     TIM16_CH1, I2C1_SCL
 PB9     TIM17_CH1, I2C1_SDA
 
 PD5     USART2_TX (Telemetry)
-PA15    USART2_RX, wire with 1k resistor for TX2 DMA possibility?
+PA15    USART2_RX
 
 PC9     TIM3_CH4 (Backlight PWM)
-PC10    USART3/4_TX (AUX3 TX - DFPlayer)
-PC11    USART3/4_RX (AUX4 RX - FS-HZCZ03-ADJ Gimbal)
 PC12    no useful AF
 PC13    no AF, USB VBUS detection
 PC14    no AF, DFPLAYER BUSY
@@ -82,8 +80,8 @@ PD3     SPI2_MISO, I2S2_MCK, USART2_CTS // out
 PD4     SPI2_MOSI, I2S2_SD, USART2_RTS  // in
 PD11    no useful AF
 
-TX4     USART3/4_TX (AUX3 Serial TX)
-RX4     USART3/4_RX (AUX4 Serial RX)
+TXD4     USART3/4_TX (AUX3 Serial TX - DFPlayer)
+RXD4     USART3/4_RX (AUX4 Serial RX - FS-HZCZ03-ADJ Gimbal)
 
 -------------------------------------
 Timers
