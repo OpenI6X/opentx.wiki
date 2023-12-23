@@ -64,7 +64,7 @@ PA10    USART1_RX (AUX Serial RX)
 PB8     TIM16_CH1, I2C1_SCL
 PB9     TIM17_CH1, I2C1_SDA
 
-PD5     USART2_TX (Telemetry)
+TX2 (PD5) USART2_TX (Telemetry)
 PA15    USART2_RX
 
 PC9     TIM3_CH4 (Backlight PWM)
