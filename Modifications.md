@@ -10,18 +10,21 @@
 ![hw](https://github.com/OpenI6X/opentx/raw/master/doc/flysky/openi6x_hardware.jpeg?raw=true)
 | PCB Pad    | Function                                                      |
 |------------|---------------------------------------------------------------|
-| `TX2`      | S.Port (CRSF) - required to connect ExpressLRS/Crossfire module         |
+| `TX2`      | S.Port (CRSF) - required to connect ExpressLRS/Crossfire module |
 | `PA9`      | AUX Serial port TX - Telemetry mirror                         |
 | `PA10`     | AUX Serial port RX - SBUS Trainer                             |
 | `PA15`     | USB connection detection                                      |
 | `PC13`     | External module power control (was `PC9` up to OpenI6X 1.5.0) |
+| `PC14`     | DFPlayer BUSY signal                                          |
+| `TXD4`     | DFPlayer RX                                                   |
+| `RXD4`     | FS-HZCZ03-ADJ Gimbal TX                                       |
 | `PC9`+`BL` | Wiring those together allows for adjustable backlight         |
 
 ## ExpressLRS/Crossfire
 
 Connection:
 ```
-TX2  <----> S.Port
+TX2 <----> S.Port
 GND <----> GND
 ```
 ExpressLRS elrsV3.lua equivalent is build in, no need to copy it to the radio. It can be used to configure both ExpressLRS and Crossfire modules.
@@ -39,9 +42,9 @@ Wire `PC9` and `BL` pads together.
 
 Connection:
 ```
-TXD4  <----> DFPlayer RX
+TXD4 <----> DFPlayer RX
 PC14 <----> DFPlayer BUSY
-GND <----> GND
+GND  <----> GND
 ```
 Requires copying soundpack files directly to SDCard root catalog sorted by filenames order. Copying order is important!
 
@@ -66,8 +69,8 @@ Tested DFPlayers:
 
 Connection:
 ```
-RXD4  <----> Gimbal TX
-GND <----> GND
+RXD4 <----> FS-HZCZ03-ADJ Gimbal TX
+GND  <----> GND
 ```
 See also: https://github.com/EdgeTX/edgetx/wiki/Flysky-Hall-Sticks-Mod
 
