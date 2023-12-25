@@ -9,7 +9,8 @@
 | `DFPLAYER`             | `NO`/`YES`                           | Enable DFPlayer Voice support (Since 1.11.0+)                                    |
 | `FLYSKY_GIMBAL`        | `NO`/`YES`                           | Enable FlySky [FS-HZCZ03-ADJ](https://www.flysky-cn.com/hzczspecifications) gimbal support (Since 1.11.0+)         |
 | `PCBI6X_ELRSV3`        | `NO`/`YES`                           | Enable ExpressLRS  config tool                                            |
-| `PCBI6X_INAV`          | `NO`/`YES`                           | Enable INAV Lite radar screen                                             
+| `PCBI6X_INAV`          | `NO`/`YES`                           | Enable INAV Lite radar screen |                                        
+| `PCBI6X_HELLO`          | `NO`/`YES`                          | Example "Hello World" radio tool to help interested programmers to create their own |
 | `PCBI6X_USB_VBUS`      | `NO`/`YES`                           | Enables detection of USB connection and removes main screen popup `USB Connect` option for USB_VBUS mod          |
 | ~~`PCBI6X_BACKLIGHT_MOD`~~ | ~~`NO`/`YES`~~                          | ~~Adds support for for backlight mod.~~ Always enabled. (Since 1.11.0+) |
 | `PCBI6X_USB_MSD`       | `NO`/`YES`                           | Enables USB Mass Storage mode. Currently forced to `YES` in CmakeList.txt |
