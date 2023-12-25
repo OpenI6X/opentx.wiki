@@ -65,13 +65,13 @@ PB8     TIM16_CH1, I2C1_SCL
 PB9     TIM17_CH1, I2C1_SDA
 
 TX2 (PD5) USART2_TX (Telemetry)
-PA15    USART2_RX
+PA15    USART2_RX, USB VBUS detection
 
 PC9     TIM3_CH4 (Backlight PWM)
 PC12    no useful AF
-PC13    no AF, USB VBUS detection
+PC13    no AF, EXTMODULE Power switch
 PC14    no AF, DFPLAYER BUSY
-PC15    no AF
+PC15    no AF. 
 
 PD0     SPI2_NSS, I2S2_WS, CAN_RX       // slave select
 PD1     SPI2_SCK, I2S2_CK, CAN_TX       // clock
