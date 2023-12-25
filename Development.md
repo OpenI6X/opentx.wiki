@@ -100,5 +100,8 @@ TIM17   MIXER_SCHEDULER
 NVIC priorities
 -------------------------------------
 
-Cortex-M0 have only 2-bits NVIC priorities: 0-3 instead of 0-7, 7 works as 3 (OK), 6 works as 2 (not sure if OK).
+Cortex-M0 have only 2-bits NVIC priorities: 0-3 instead of 0-7: 
+priority 7 works as 3 (OK), 
+priority 6 works as 2 (most probably OK),
+priority 8 becomes 0 (absolutely bad, because it becomes highest priority).
 ```
