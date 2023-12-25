@@ -40,6 +40,8 @@ Wire `PC9` and `BL` pads together.
 
 ## DFPlayer
 
+Adds voice announcements capability.
+ 
 Connection:
 ```
 TXD4 <----> DFPlayer RX
