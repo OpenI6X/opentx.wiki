@@ -13,12 +13,12 @@
 | `TX2`      | S.Port (CRSF) - required to connect ExpressLRS/Crossfire module |
 | `PA9`      | AUX Serial port TX - Telemetry mirror                         |
 | `PA10`     | AUX Serial port RX - SBUS Trainer                             |
-| `PA15`     | USB connection detection                                      |
+| `PA15`     | Automatic USB connection detection                            |
 | `PC13`     | External module power control (was `PC9` up to OpenI6X 1.5.0) |
-| `PC14`     | DFPlayer BUSY signal                                          |
-| `TXD4`     | DFPlayer RX                                                   |
-| `RXD4`     | FS-HZCZ03-ADJ Gimbal TX                                       |
-| `PC9`+`BL` | Wiring those together allows for adjustable backlight         |
+| `PC14`     | DFPlayer `BUSY`                                               |
+| `TXD4`     | DFPlayer `RX`                                                 |
+| `RXD4`     | FS-HZCZ03-ADJ Gimbal `TX`                                     |
+| `PC9`+`BL` | Wiring those together enables adjustable backlight            |
 
 ## ExpressLRS/Crossfire
 
@@ -29,7 +29,7 @@ GND <----> GND
 ```
 ExpressLRS elrsV3.lua equivalent is build in, no need to copy it to the radio. It can be used to configure both ExpressLRS and Crossfire modules.
 
-Adjust port baudrate by going to: Radio Settings -> Hardware. Test available speeds and see which one works with your module.
+To adjust port baudrate by going to: `Radio Settings -> Hardware -> Baudrate`. Test available speeds and see which one works with your module.
 
 ## Adjustable backlight level
 
@@ -40,15 +40,8 @@ Wire `PC9` and `BL` pads together.
 
 ## DFPlayer
 
-Adds voice announcements capability.
- 
-Connection:
-```
-TXD4 <----> DFPlayer RX
-PC14 <----> DFPlayer BUSY
-GND  <----> GND
-```
-Requires copying soundpack files directly to SDCard root catalog sorted by filenames order. Copying order is important!
+Adds voice announcements capability.<br>
+Requires copying soundpack files directly to SDCard root catalog sorted by filenames order. Copying order is important. Numeric index in front of filenames is to maintain proper files order. 
 
 You can add 9 custom sounds under names:
 ```
@@ -62,6 +55,14 @@ You can add 9 custom sounds under names:
 0278_custm8.wav
 0279_custm9.wav
 ```
+ 
+Connection:
+```
+TXD4 <----> DFPlayer RX
+PC14 <----> DFPlayer BUSY
+GND  <----> GND
+```
+
 Tested DFPlayers:
 - AB22A795251 - OK,
 - GD3200D - OK,
