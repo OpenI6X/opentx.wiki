@@ -1,8 +1,8 @@
 ## Table of contents
 - [All optional hardware connections](#all-optional-hardware-connections)
-- [ExpressLRS/Crossfire](#ExpressLRSCrossfire)
+- [S.Port - ExpressLRS/Crossfire](#ExpressLRSCrossfire)
 - [Adjustable backlight level](#adjustable-backlight-level)
-- [DFPlayer](#dfplayer)
+- [DFPlayer - Voice annoucements](#dfplayer)
 - [FlySky FS-HZCZ03-ADJ Gimbal](#flysky-fs-hzcz03-adj-gimbal)
 
 ## All optional hardware connections
