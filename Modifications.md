@@ -29,7 +29,7 @@ GND <----> GND
 ```
 ExpressLRS elrsV3.lua equivalent is build in, no need to copy it to the radio. It can be used to configure both ExpressLRS and Crossfire modules.
 
-To adjust port baudrate by going to: `Radio Settings -> Hardware -> Baudrate`. Test available speeds and see which one works with your module.
+To adjust port baudrate go to: `Radio Settings -> Hardware -> Baudrate`. Test available speeds and see which one works best with your module.
 
 ## Adjustable backlight level
 
