@@ -10,6 +10,7 @@ To enter DFU mode for the first time you will need to open the radio and jump tw
 ![](https://github.com/OpenI6X/opentx/raw/master/doc/flysky/dfu_jump_r53.jpg)
 
 Connect the radio to the computer with the provided USB cable and turn it on. A new device will appear called "STM32 BOOTLOADER".
+If you have trouble seeing new device, read this: https://www.hanselman.com/blog/how-to-fix-dfuutil-stm-winusb-zadig-bootloaders-and-other-firmware-flashing-issues-on-windows
 
 ### Flash using EdgeTX buddy webpage
 
