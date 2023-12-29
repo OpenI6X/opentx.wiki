@@ -9,8 +9,10 @@ To enter DFU mode for the first time you will need to open the radio and jump tw
 
 ![](https://github.com/OpenI6X/opentx/raw/master/doc/flysky/dfu_jump_r53.jpg)
 
-Connect the radio to the computer with the provided USB cable and turn it on. A new device will appear called "STM32 BOOTLOADER".
-If you have trouble seeing new device, read this: https://www.hanselman.com/blog/how-to-fix-dfuutil-stm-winusb-zadig-bootloaders-and-other-firmware-flashing-issues-on-windows
+Connect the radio to the computer with the provided USB cable and turn it on. A new device will appear called "STM32 BOOTLOADER".<br>
+If you have trouble seeing new device, you may need to install drivers:
+* Official STM32 ones: https://www.st.com/en/development-tools/stm32cubeprog.html,
+* or Zadig: https://www.hanselman.com/blog/how-to-fix-dfuutil-stm-winusb-zadig-bootloaders-and-other-firmware-flashing-issues-on-windows
 
 ### Flash using EdgeTX buddy webpage
 
@@ -20,13 +22,13 @@ If you have trouble seeing new device, read this: https://www.hanselman.com/blog
 4. Click "Flash via USB" and choose STM32 BOOTLOADER device.
 5. Click "next" and "Start flashing". Wait for the whole process to finish. Done!
 
-### Flashing on linux
+### Flashing on Linux
 `dfu-util -s 0x08000000:leave -a 0 -D firmware.bin`
 
 ### Alternatively flash using STM32 CubeProgrammer/Geehy DFUProgrammer/QMK Toolbox
 
-- In case of STM32 MCU, first you will need to install the [STM32CubeProgrammer](https://www.st.com/en/development-tools/stm32cubeprog.html) in your computer.<br>
-- In case of APM32 MCU install the [Geehy DFUDriver & DFUProgrammer](https://www.geehy.com/support/apm32/?id=383).<br>
+- For STM32 MCU, first you will need to install the [STM32CubeProgrammer](https://www.st.com/en/development-tools/stm32cubeprog.html) in your computer.<br>
+- For APM32 MCU install the [Geehy DFUDriver & DFUProgrammer](https://www.geehy.com/support/apm32/?id=383).<br>
 - You may also try to use [QMK Toolbox](https://github.com/qmk/qmk_toolbox).
 
 Open the STM32 CubeProgrammer. Select USB in the dropdown from the right, then press Connect.
