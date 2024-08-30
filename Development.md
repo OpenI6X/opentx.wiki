@@ -79,6 +79,9 @@ PD3     SPI2_MISO, I2S2_MCK, USART2_CTS // out
 PD4     SPI2_MOSI, I2S2_SD, USART2_RTS  // in
 PD11    no useful AF
 
+PF9     TIM15_CH1 (PPM IN)
+PF10    TIM15_CH2 (PPM OUT)
+
 TXD4    USART3/4_TX (AUX3 Serial TX - DFPlayer)
 RXD4    USART3/4_RX (AUX4 Serial RX - FS-HZCZ03-ADJ Gimbal)
 
@@ -103,5 +106,5 @@ NVIC priorities
 Cortex-M0 have only 2-bits NVIC priorities: 0-3 instead of 0-15: 
 priority 6 becomes 2 (most probably OK),
 priority 7 becomes 3 (OK), 
-priority 8 becomes 0 (absolutely bad, because it becomes highest priority).
+priority 8 becomes 0 (wrong).
 ```
