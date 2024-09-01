@@ -70,6 +70,8 @@ Tested DFPlayers:
 
 ## FlySky FS-HZCZ03-ADJ Gimbal
 
+Requires custom firmware build with `FLYSKY_GIMBAL=YES`.
+
 Connection:
 ```
 RXD4 <----> FS-HZCZ03-ADJ Gimbal TX
