@@ -66,6 +66,7 @@ GND  <----> GND
 Tested DFPlayers:
 - AB22A795251 - OK,
 - GD3200D - OK,
+- GD3200A/B - laggy, too slow to set volume at boot, not recommended,
 - MH2024K-24SS - laggy, about 650ms delay, cannot keep up with timer count down, not recommended,
 
 ## FlySky FS-HZCZ03-ADJ Gimbal
