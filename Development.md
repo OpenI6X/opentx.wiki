@@ -16,6 +16,7 @@
 | `PCBI6X_USB_MSD`       | `NO`/`YES`                           | Enables USB Mass Storage mode. Currently forced to `YES` in CmakeList.txt |
 | `AFHDS2A_LQI_CH`       | 1-17                                 | Injects RSSI at channel, default: 17                                      |
 | `CRSF_UNINVERTED`      | `NO`/`YES`                           | Disable inversion of S.Port(CRSF), useful if you want to use ExpressLRS RX as TX option.(since 1.11.0+)                 |
+| `FAKE_RSSI`            | `NO`/`YES`                           | Converts TRSS to RSSI data for receivers not sending RSSI.  |
 | `EXTPWR_INVERT`        | `NO`/`YES`                           | Invert ext module power pin `PC13` to allow use of P-MOSFET. (since 1.12.0+)                                                      |
 | `PPM_UNIT`             | `US`/`PERCENT_PREC0`/`PERCENT_PREC1` | Channel value unit                                                        |
 | `DEBUG`                | `NO`/`YES`                           | Enable DEBUG serial output                                                |
