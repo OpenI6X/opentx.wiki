@@ -35,7 +35,9 @@ Images to use:
 ## Flash
 ST-Link: `sudo st-flash write <file_to_flash>.bin 0x08000000`
 
-USB DFU Mode: `dfu-util -a0 -s 0x08000000:leave -d 0483:df11 -D <file_to_flash>.bin`
+STM32 USB DFU Mode: `dfu-util -a0 -s 0x08000000:leave -d 0483:df11 -D <file_to_flash>.bin`
+
+APM32 USB DFU Mode: `dfu-util -a0 -s 0x08000000:leave -d 314b:0106 -D <file_to_flash>.bin`
 
 ## Debug serial port
 Located at `PA9` TX,`PA10` RX pins.
