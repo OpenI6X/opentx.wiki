@@ -13,7 +13,7 @@
 | `PCBI6X_HELLO`          | `NO`/`YES`                          | Example "Hello World" radio tool to help interested programmers to create their own |
 | `PCBI6X_USB_VBUS`      | `NO`/`YES`                           | Enables detection of USB connection and removes main screen popup `USB Connect` option for USB_VBUS mod          |
 | ~~`PCBI6X_BACKLIGHT_MOD`~~ | ~~`NO`/`YES`~~                          | ~~Adds support for for backlight mod.~~ Always enabled. (Since 1.11.0+) |
-| `PCBI6X_USB_MSD`       | `NO`/`YES`                           | Enables USB Mass Storage mode. Currently forced to `YES` in CmakeList.txt |
+| `PCBI6X_USB_MSD`       | `NO`/`YES`                           | Enables USB Mass Storage mode. |
 | `AFHDS2A_LQI_CH`       | 1-17                                 | Injects RSSI at channel, default: 17                                      |
 | `CRSF_UNINVERTED`      | `NO`/`YES`                           | Disable inversion of S.Port(CRSF), useful if you want to use ExpressLRS RX as TX option.(since 1.11.0+)                 |
 | `FAKE_RSSI`            | `NO`/`YES`                           | Converts TRSS to RSSI data for receivers not sending RSSI.  |
