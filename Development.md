@@ -42,9 +42,8 @@ STM32 USB DFU Mode: `dfu-util -a0 -s 0x08000000:leave -d 0483:df11 -D <file_to_f
 APM32 USB DFU Mode: `dfu-util -a0 -s 0x08000000:leave -d 314b:0106 -D <file_to_flash>.bin`
 
 ## Debug serial port
-Located at `PA9` TX,`PA10` RX pins.
-
-`# sudo cat /dev/ttyUSB0 115200`
+Use USB Serial mode for VCP debug log or AUX Serial located at `PA9` TX,`PA10` RX pins.
+Serial port runs @115200 bauds, 8N1.
 
 ## STM32F072 Used peripherals and pin mapping
 ```
