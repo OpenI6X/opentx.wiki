@@ -12,6 +12,7 @@
 | `PCBI6X_INAV`          | `NO`/`YES`                           | Enable INAV Lite radar screen |                                        
 | `PCBI6X_HELLO`          | `NO`/`YES`                          | Example "Hello World" radio tool to help interested programmers to create their own |
 | `PCBI6X_USB_VBUS`      | `NO`/`YES`                           | Enables detection of USB connection and removes main screen popup `USB Connect` option for USB_VBUS mod          |
+| `USB_SERIAL`      | `NO`/`YES`                           | Enables USB Serial modes - Telemetry mirror or debug in `DEBUG` build. |
 | ~~`PCBI6X_BACKLIGHT_MOD`~~ | ~~`NO`/`YES`~~                          | ~~Adds support for for backlight mod.~~ Always enabled. (Since 1.11.0+) |
 | `PCBI6X_USB_MSD`       | `NO`/`YES`                           | Enables USB Mass Storage mode. |
 | `AFHDS2A_LQI_CH`       | 1-17                                 | Injects RSSI at channel, default: 17                                      |
