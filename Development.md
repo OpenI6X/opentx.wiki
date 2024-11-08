@@ -54,8 +54,8 @@ DMA
 Channel 1: ADC              // ADC
 Channel 2: TX1, TX3         // - not used - AUX Serial TX (USART1)
 Channel 3: RX1, RX3         // AUX Serial RX (USART1)
-Channel 4: TX1, TX2         // Telemetry DMA (TX2) (USART2), can be reused for A7105 SPI1 TX
-Channel 5: RX1, RX2         // - not used - CRSF RX, A7105 SPI1 RX?
+Channel 4: TX1, TX2         // Telemetry TX DMA (TX2) (USART2), can be reused for A7105 SPI1 TX
+Channel 5: RX1, RX2         // Telemetry RX DMA (TX2) (USART2), can be reused for A7105 SPI1 RX
 Channel 6: RX2, RX3, RX4    // AUX4 Serial RX (USART4)
 Channel 7: TX2, TX3, TX4    // - not used -
 
