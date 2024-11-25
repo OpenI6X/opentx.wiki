@@ -34,6 +34,7 @@ To adjust port baudrate go to: `Radio Settings -> Hardware -> Baudrate`. Test av
 ## Adjustable backlight level
 
 Wire `PC9` and `BL` pads together.
+Adjust backlight level in Radio setup menu.
 
 ![hw](https://github.com/OpenI6X/opentx/raw/master/doc/flysky/backlight_mod.jpg?raw=true)
 
@@ -41,7 +42,7 @@ Wire `PC9` and `BL` pads together.
 ## DFPlayer
 
 Adds voice announcements capability.<br>
-Requires copying soundpack files directly to SDCard root catalog sorted by filenames order. Copying order is important. Numeric index in front of filenames is to maintain proper files order. 
+Requires copying soundpack files directly to SDCard root catalog, sorted by filenames order. Numeric index in front of filenames is to maintain proper files order. 
 
 You can add 9 custom sounds under names:
 ```
