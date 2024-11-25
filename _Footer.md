@@ -1,1 +1,1 @@
-OpenI6X
+OpenI6X - Custom OpenTX / EdgeTX for FlySky i6X
