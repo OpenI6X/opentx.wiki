@@ -1,5 +1,7 @@
 ## ST-Link pinout 
 
+ST-Link is not required, you can flash using DFU mode without any additional hardware.
+
 ![ST-Link pinout](https://raw.githubusercontent.com/OpenI6X/opentx/master/doc/flysky/flysky-i6x%20st-link%20pinout%20small.png)
 
 ## Selected build time options
@@ -41,8 +43,8 @@ STM32 USB DFU Mode: `dfu-util -a0 -s 0x08000000:leave -d 0483:df11 -D <file_to_f
 
 APM32 USB DFU Mode: `dfu-util -a0 -s 0x08000000:leave -d 314b:0106 -D <file_to_flash>.bin`
 
-## Debug serial port
-Use USB Serial mode for VCP debug log or AUX Serial located at `PA9` TX,`PA10` RX pins.
+## Debug port
+Use USB Serial mode for debug log or AUX Serial port TX located at `PA9` PCB pad.
 Serial port runs @115200 bauds, 8N1.
 
 ## STM32F072 Used peripherals and pin mapping
