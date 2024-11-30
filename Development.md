@@ -13,9 +13,7 @@ ST-Link is not required, you can flash using DFU mode without any additional har
 | `PCBI6X_ELRS`          | `NO`/`YES`                           | Enable ExpressLRS/CRSF configuration tool (LUA alternative)                          |
 | `PCBI6X_INAV`          | `NO`/`YES`                           | Enable INAV Lite radar screen |                                        
 | `PCBI6X_HELLO`          | `NO`/`YES`                          | Example "Hello World" radio tool to help interested programmers to create their own |
-| ~~`USB_VBUS`~~      | ~~`NO`/`YES`~~                           | ~~Enables detection of USB connection and removes main screen popup `USB Connect` option for USB_VBUS mod~~ Not needed, USB DM is used as detect. |
 | `USB_SERIAL`      | `NO`/`YES`                           | Enables USB Serial modes - Telemetry mirror or debug in `DEBUG` build. |
-| ~~`PCBI6X_BACKLIGHT_MOD`~~ | ~~`NO`/`YES`~~                          | ~~Adds support for for backlight mod.~~ Always enabled. (Since 1.11.0+) |
 | `USB_MSD`       | `NO`/`YES`                           | Enables USB Mass Storage mode. |
 | `AFHDS2A_LQI_CH`       | 1-17                                 | Injects RSSI at channel, default: 17                                      |
 | `CRSF_UNINVERTED`      | `NO`/`YES`                           | Disable inversion of S.Port(CRSF), useful if you want to use ExpressLRS RX as TX option.(since 1.11.0+)                 |
