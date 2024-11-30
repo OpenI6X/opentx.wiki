@@ -16,10 +16,6 @@ The FlySky FS-i6X does not have a software-controlled shutdown button. If you se
 - Save timers (timers are not saved automatically).
 - Save changes while USB is connected (settings are not saved automatically when USB is connected).
 
-## ~~USB connection~~
-
-~~FlySky FS-i6X don't have a USB VBUS making it impossible to detect USB connection. To connect press OK on main screen and select "USB Connect" (In version 1.8.0 or earlier it's in: Radio Setup -> "USB Detect").~~
-
 ## Powering by 2S Li-Po/Li-ion/18650
 
 FlySky i6X is officially rated for up to 6V. Running anything above will damage your radio.
