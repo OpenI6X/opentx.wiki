@@ -14,7 +14,7 @@ If you have trouble seeing new device, you may need to install drivers:
 * Official STM32 ones: https://www.st.com/en/development-tools/stm32cubeprog.html,
 * or Zadig: https://www.hanselman.com/blog/how-to-fix-dfuutil-stm-winusb-zadig-bootloaders-and-other-firmware-flashing-issues-on-windows
 
-### Flash using EdgeTX buddy webpage
+## Flash using EdgeTX buddy webpage
 
 1. Enter DFU mode.
 2. Go to https://buddy.edgetx.org
@@ -22,10 +22,10 @@ If you have trouble seeing new device, you may need to install drivers:
 4. Click "Flash via USB" and choose STM32 BOOTLOADER device.
 5. Click "next" and "Start flashing". Wait for the whole process to finish. Done!
 
-### Flashing on Linux
+## Flashing on Linux
 `dfu-util -s 0x08000000:leave -a 0 -D firmware.bin`
 
-### Alternatively flash using STM32 CubeProgrammer/Geehy DFUProgrammer/QMK Toolbox
+## Alternatively flash using STM32 CubeProgrammer/Geehy DFUProgrammer/QMK Toolbox
 
 - For STM32 MCU, first you will need to install the [STM32CubeProgrammer](https://www.st.com/en/development-tools/stm32cubeprog.html) in your computer.<br>
 - For APM32 MCU install the [Geehy DFUDriver & DFUProgrammer](https://www.geehy.com/support/apm32/?id=383).<br>
