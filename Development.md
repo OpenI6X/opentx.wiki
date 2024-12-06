@@ -47,7 +47,7 @@ Serial port runs @115200 bauds, 8N1.
 
 ## STM32F072 Used peripherals and pin mapping
 
-### GPIO
+### GPIO / Exposed pads
 
 Pin | AF | Usage |
 -- | -- | -- |
