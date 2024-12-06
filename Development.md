@@ -46,70 +46,65 @@ Use USB Serial mode for debug log or AUX Serial port TX located at `PA9` PCB pad
 Serial port runs @115200 bauds, 8N1.
 
 ## STM32F072 Used peripherals and pin mapping
-```
--------------------------------------
-DMA
--------------------------------------
 
-Channel 1: ADC              // ADC
-Channel 2: TX1, TX3         // - not used - AUX Serial TX (USART1)
-Channel 3: RX1, RX3         // AUX Serial RX (USART1)
-Channel 4: TX1, TX2         // Telemetry TX DMA (TX2) (USART2), can be reused for A7105 SPI1 TX
-Channel 5: RX1, RX2         // Telemetry RX DMA (TX2) (USART2), can be reused for A7105 SPI1 RX
-Channel 6: RX2, RX3, RX4    // AUX4 Serial RX (USART4)
-Channel 7: TX2, TX3, TX4    // - not used -
+### GPIO
 
--------------------------------------
-Exposed PADS
--------------------------------------
+Pin | Function | Used as |
+-- | -- | -- |
+PA9 | USART1_TX | AUX Serial TX
+PA10 | USART1_RX | AUX Serial RX
+PB8 | TIM16_CH1, I2C1_SCL
+PB9 | TIM17_CH1, I2C1_SDA
+TX2 (PD5) | USART2_TX | CRSF/Telemetry TX
+PA15 | USART2_RX | CRSF/Telemetry RX
+PC9 | TIM3_CH4 | Backlight PWM
+PC12 | No useful AF | 
+PC13 | No AF | EXTMODULE Power switch
+PC14 | No AF | DFPLAYER BUSY
+PC15 | No AF | 
+PD0 | SPI2_NSS, I2S2_WS, CAN_RX (Slave select) |  
+PD1 | SPI2_SCK, I2S2_CK, CAN_TX (Clock) |  
+PD3 | SPI2_MISO, I2S2_MCK, USART2_CTS (Out) |  
+PD4 | SPI2_MOSI, I2S2_SD, USART2_RTS (In) |  
+PD11 | No useful AF |  
+PF9 | TIM15_CH1 | PPM IN
+PF10 | TIM15_CH2 | PPM OUT
+TXD4 | USART3/4_TX | AUX3 Serial TX - DFPlayer
+RXD4 | USART3/4_RX | AUX4 Serial RX - FS-HZCZ03-ADJ Gimbal
 
-PA9     USART1_TX (AUX Serial TX)
-PA10    USART1_RX (AUX Serial RX)
+### DMA
 
-PB8     TIM16_CH1, I2C1_SCL
-PB9     TIM17_CH1, I2C1_SDA
+Channel | Pins | Description
+-- | -- | --
+1 | ADC | ADC
+2 | TX1, TX3 | 
+3 | RX1, RX3 | AUX Serial RX (USART1)
+4 | TX1, TX2 | Telemetry TX DMA (TX2) (USART2), can be reused for A7105 SPI1 RX
+5 | RX1, RX2 | Telemetry RX DMA (RX2) (USART2), can be reused for A7105 SPI1 TX
+6 | RX2, RX3, RX4 | AUX4 Serial RX (USART4)
+7 | TX2, TX3, TX4 | 
 
-TX2 (PD5) USART2_TX (Telemetry)
-PA15    USART2_RX
+### Timers
 
-PC9     TIM3_CH4 (Backlight PWM)
-PC12    no useful AF
-PC13    no AF, EXTMODULE Power switch
-PC14    no AF, DFPLAYER BUSY
-PC15    no AF. 
+Timer | Description
+-- | --
+TIM1 | Buzzer PWM
+TIM2 | 
+TIM3 | BACKLIGHT_TIMER PWM
+TIM6 | STM32F0 delays
+TIM7 | TIMER_2MHz
+TIM14 | INTERRUPT_xMS
+TIM15 | PPM (External module) + Trainer
+TIM16 | Internal RF
+TIM17 | MIXER_SCHEDULER
 
-PD0     SPI2_NSS, I2S2_WS, CAN_RX       // slave select
-PD1     SPI2_SCK, I2S2_CK, CAN_TX       // clock
-PD3     SPI2_MISO, I2S2_MCK, USART2_CTS // out
-PD4     SPI2_MOSI, I2S2_SD, USART2_RTS  // in
-PD11    no useful AF
+### NVIC priorities
 
-PF9     TIM15_CH1 (PPM IN)
-PF10    TIM15_CH2 (PPM OUT)
+Cortex-M0 (2 bits) | Cortex-M3/4 (4 bits)
+-- | --
+0 | 0
+1 | 1
+2 | 2-6
+3 | 7+
 
-TXD4    USART3/4_TX (AUX3 Serial TX - DFPlayer)
-RXD4    USART3/4_RX (AUX4 Serial RX - FS-HZCZ03-ADJ Gimbal)
 
--------------------------------------
-Timers
--------------------------------------
-
-TIM1    Buzzer PWM
-TIM2    -
-TIM3    BACKLIGHT_TIMER PWM
-TIM6    STM32F0 delays
-TIM7    TIMER_2MHz
-TIM14   INTERRUPT_xMS
-TIM15   PPM (External module) + Trainer
-TIM16   Internal RF
-TIM17   MIXER_SCHEDULER
-
--------------------------------------
-NVIC priorities
--------------------------------------
-
-Cortex-M0 have only 2-bits NVIC priorities: 0-3 instead of 0-15: 
-priority 6 becomes 2 (most probably OK),
-priority 7 becomes 3 (OK), 
-priority 8 becomes 0 (wrong).
-```
