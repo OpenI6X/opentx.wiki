@@ -45,7 +45,7 @@ APM32 USB DFU Mode: `dfu-util -a0 -s 0x08000000:leave -d 314b:0106 -D <file_to_f
 Use USB Serial mode for debug log or AUX Serial port TX located at `PA9` PCB pad.
 Serial port runs @115200 bauds, 8N1.
 
-## STM32F072 Used peripherals and pin mapping
+## STM32F072 hardware mappings
 
 ### GPIO / Exposed pads
 
