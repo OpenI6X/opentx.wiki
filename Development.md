@@ -49,7 +49,7 @@ Serial port runs @115200 bauds, 8N1.
 
 ### GPIO
 
-Pin | Function | Used as |
+Pin | AF | Used as |
 -- | -- | -- |
 PA9 | USART1_TX | AUX Serial TX
 PA10 | USART1_RX | AUX Serial RX
