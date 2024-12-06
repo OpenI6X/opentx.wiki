@@ -49,7 +49,7 @@ Serial port runs @115200 bauds, 8N1.
 
 ### GPIO
 
-Pin | AF | Used as |
+Pin | AF | Usage |
 -- | -- | -- |
 PA9 | USART1_TX | AUX Serial TX
 PA10 | USART1_RX | AUX Serial RX
@@ -74,7 +74,7 @@ RXD4 | USART3/4_RX | AUX4 Serial RX - FS-HZCZ03-ADJ Gimbal
 
 ### DMA
 
-Channel | Pins | Description
+Channel | Pins | Usage
 -- | -- | --
 1 | ADC | ADC
 2 | TX1, TX3 | 
@@ -86,7 +86,7 @@ Channel | Pins | Description
 
 ### Timers
 
-Timer | Description
+Timer | Usage
 -- | --
 TIM1 | Buzzer PWM
 TIM2 | 
