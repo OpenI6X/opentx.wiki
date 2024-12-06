@@ -62,10 +62,10 @@ PC12 | No useful AF |
 PC13 | No AF | EXTMODULE Power switch
 PC14 | No AF | DFPLAYER BUSY
 PC15 | No AF | 
-PD0 | SPI2_NSS, I2S2_WS, CAN_RX (Slave select) |  
-PD1 | SPI2_SCK, I2S2_CK, CAN_TX (Clock) |  
-PD3 | SPI2_MISO, I2S2_MCK, USART2_CTS (Out) |  
-PD4 | SPI2_MOSI, I2S2_SD, USART2_RTS (In) |  
+PD0 | SPI2_NSS (Slave select) |  
+PD1 | SPI2_SCK (Clock) |  
+PD3 | SPI2_MISO (Out) |  
+PD4 | SPI2_MOSI (In) |  
 PD11 | No useful AF |  
 PF9 | TIM15_CH1 | PPM IN
 PF10 | TIM15_CH2 | PPM OUT
