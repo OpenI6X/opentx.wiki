@@ -74,7 +74,7 @@ RXD4 | USART3/4_RX | AUX4 Serial RX - FS-HZCZ03-ADJ Gimbal
 
 ### DMA
 
-Channel | Pins | Usage
+Channel | Mapping | Usage
 -- | -- | --
 1 | ADC | ADC
 2 | TX1, TX3 | 
