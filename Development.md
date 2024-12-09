@@ -16,7 +16,7 @@ ST-Link is not required, you can flash using DFU mode without any additional har
 | `USB_SERIAL`      | `NO`/`YES`                           | Enable USB Serial modes - Telemetry mirror or debug in `DEBUG` build. |
 | `USB_MSD`       | `NO`/`YES`                           | Enable USB Mass Storage mode. |
 | `AFHDS2A_LQI_CH`       | 1-17                                 | Injects RSSI at channel, default: 17                                |
-| `SBUS_TRAINER`       | `NO`/`YES`                 | Enable SBUS Trainer mode support and trainer connected/disconnected sounds. (1.13.0+) |
+| `SBUS_TRAINER`       | `NO`/`YES`                 | Enable SBUS Trainer mode and trainer connected/disconnected sounds. (1.13.0+) |
 | ~~`CRSF_UNINVERTED`~~ | ~~`NO`/`YES`~~ | ~~Disable inversion of S.Port(CRSF), useful if you want to use ExpressLRS RX as TX option.(1.11.0-1.12.1)~~  |
 | `CRSF_FULLDUPLEX` | `NO`/`YES`          | Enable CRSF full duplex mode with RX pin at `PA15` pad. Removes inversion. Use with i.e.: ELRS RX as TX configuration. (1.13.0+)  |
 | `CRSF_EXTENDED_TYPES` | `NO`/`YES`          | Enable CRSF configuration parameters `STRING` and `FLOAT` types support.      |
