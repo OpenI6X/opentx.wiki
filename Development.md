@@ -21,11 +21,12 @@ ST-Link is not required, you can flash using DFU mode without any additional har
 | `CRSF_FULLDUPLEX` | `NO`/`YES`          | Enable CRSF full duplex mode with RX pin at `PA15` pad. Removes inversion. Use with i.e.: ELRS RX as TX configuration. (1.13.0+)  |
 | `CRSF_EXTENDED_TYPES` | `NO`/`YES`          | Enable CRSF configuration parameters `STRING` and `FLOAT` types support.      |
 | `FAKE_RSSI`            | `NO`/`YES`                           | Converts TRSS to RSSI data for receivers not sending RSSI.  |
-| `EXTPWR_INVERT`        | `NO`/`YES`                           | Invert ext module power pin `PC13` to allow use of P-MOSFET. (1.12.0+)                                                      |
-| `PPM_UNIT`             | `US`/`PERCENT_PREC0`/`PERCENT_PREC1` | Channel value unit                                                        |
-| `DEBUG`                | `NO`/`YES`                           | Enable DEBUG serial output                                                |
-| `GVARS`                | `NO`/`YES`                           | Enable Global Variables                                                   |
-| `HELI`                 | `NO`/`YES`                           | Enable Heli menu                                                          |
+| `EXTPWR_INVERT`        | `NO`/`YES`                           | Invert ext module power pin `PC13` to allow use of P-MOSFET. (1.12.0+) |
+| `MENU_DIAG_ANAS_KEYS` | `NO`/`YES` | Enable Keys and analogs diagnostics screens |
+| `PPM_UNIT`             | `US`/`PERCENT_PREC0`/`PERCENT_PREC1` | Channel value unit         |
+| `DEBUG`                | `NO`/`YES`                           | Enable DEBUG serial output |
+| `GVARS`                | `NO`/`YES`                           | Enable Global Variables    |
+| `HELI`                 | `NO`/`YES`                           | Enable Heli menu           |
 
 ## Compile
 `docker run --rm -it -e "BOARD_NAME=i6x" -e "CMAKE_FLAGS=PCB=I6X HELI=NO GVARS=YES PCBI6X_INAV=NO PCBI6X_ELRS=YES DEBUG=NO" -v ${PWD}:/opentx ajjjjjjjj/opentx-docker-i6x`
