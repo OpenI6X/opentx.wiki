@@ -44,7 +44,7 @@ Once you've saved the backup .bin, select Open File tab and select the .bin you 
 ## Upgrading already installed firmware
 
 The process is the same, but you don't need to open the radio and jump the pads.<br>
-**Start DFU bootloader mode using trims and Power switch** - Push horizontal trims to the center + power on radio a the same time.
+**Start DFU bootloader mode using trims and Power switch** - Push both the two inner horizontal trim buttons together and power on the radio.
 
 ## Restoring original firmware
 Do the same steps as in [Upgrading already installed firmware](##upgrading-already-installed-firmware), but flash your backup. If you don't have one, see our [Discord](https://discord.gg/3vKfYNTVa2) or [Telegram](https://t.me/otx_flysky_i6x) and ask other users for copy.
