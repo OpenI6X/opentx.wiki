@@ -8,6 +8,10 @@
 | **[CANCEL]** | Return, back, cancel. Long press in ExpressLRS menu to exit.                                                             |                      
 | **[BIND]**   | Scroll pages right or left (long press), go right in a line. Long press on the main screen to go to Radio Settings menu. |
 
+## DFU Mode
+
+Turn off the radio transmitter.  Pull both horizontal trim switches inward together and turn on the power switch.
+
 ## Shutdown
 
 The FlySky FS-i6X does not have a software-controlled shutdown button. If you see a ▫ (small square) icon in the top-right corner of the main screen, wait until it disappears, as it indicates that settings are still being saved. Alternatively, you can use the "Save All" option from the main screen's popup menu to:
