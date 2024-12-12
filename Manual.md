@@ -10,7 +10,7 @@
 
 ## DFU Mode
 
-Turn off the radio transmitter.  Pull both horizontal trim switches inward together and turn on the power switch.
+Turn off the radio transmitter. Push both the two inner horizontal trim buttons together and power on the radio.
 
 ## Shutdown
 
