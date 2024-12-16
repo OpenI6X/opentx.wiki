@@ -59,7 +59,7 @@ PA10 | USART1_RX | AUX Serial RX
 PB8 | TIM16_CH1, I2C1_SCL
 PB9 | TIM17_CH1, I2C1_SDA
 TX2 (PD5) | USART2_TX | CRSF/Telemetry TX
-PA15 | USART2_RX | CRSF/Telemetry RX
+PA15 | USART2_RX | CRSF/Telemetry RX (CRSF_FULLDUPLEX mode)
 PC9 | TIM3_CH4 | Backlight PWM
 PC12 | No useful AF | 
 PC13 | No AF | EXTMODULE Power switch
