@@ -80,12 +80,12 @@ RXD4 | USART3/4_RX | AUX4 Serial RX - FS-HZCZ03-ADJ Gimbal
 Channel | Mapping | Usage
 -- | -- | --
 1 | ADC | ADC
-2 | TX1, TX3 | 
-3 | RX1, RX3 | AUX Serial RX (USART1)
-4 | TX1, TX2 | Telemetry TX DMA (TX2) (USART2), can be reused for A7105 SPI1 RX
-5 | RX1, RX2 | Telemetry RX DMA (RX2) (USART2), can be reused for A7105 SPI1 TX
-6 | RX2, RX3, RX4 | AUX4 Serial RX (USART4)
-7 | TX2, TX3, TX4 | 
+2 | TX1, TX3, SPI1_RX | 
+3 | RX1, RX3, SPI1_TX | AUX Serial RX (USART1)
+4 | TX1, TX2, SPI2_RX | Telemetry TX DMA (TX2) (USART2)
+5 | RX1, RX2, SPI2_TX | Telemetry RX DMA (RX2) (USART2)
+6 | RX2, RX3, RX4, SPI2_RX | AUX4 Serial RX (USART4)
+7 | TX2, TX3, TX4, SPI2_TX | 
 
 ### Timers
 
