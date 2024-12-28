@@ -14,7 +14,7 @@ Turn off the radio transmitter. Push both the two inner horizontal trim buttons 
 
 ## Shutdown
 
-The FlySky FS-i6X does not have a software-controlled shutdown button. If you see a ▫ (small square) icon in the top-right corner of the main screen, wait until it disappears, as it indicates that settings are still being saved. Alternatively, you can use the "Save All" option from the main screen's popup menu to:
+The FlySky FS-i6X does not have a software-controlled shutdown button. If you see a ▫ (small square) icon in the top-right corner of the main screen, wait until it disappears, as it indicates that settings are still being saved. Alternatively, you can use the "**Save All**" option from the main screen's popup menu to:
 
 - Speed up the saving process.
 - Save timers (timers are not saved automatically).
