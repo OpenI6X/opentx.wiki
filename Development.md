@@ -23,7 +23,7 @@ ST-Link is not required, you can flash using DFU mode without any additional har
 | `FAKE_RSSI`            | `NO`/`YES`                           | Converts TRSS to RSSI data for receivers not sending RSSI.  |
 | `EXTPWR_INVERT`        | `NO`/`YES`                           | Invert ext module power pin `PC13` to allow use of P-MOSFET. (1.12.0+) |
 | `MENU_DIAG_ANAS_KEYS` | `NO`/`YES` | Enable Keys and analogs diagnostics screens |
-| `PPM_UNIT`             | `US`/`PERCENT_PREC0`/`PERCENT_PREC1` | Channel value unit         |
+| ~~`PPM_UNIT`~~         | ~~`US`/`PERCENT_PREC0`/`PERCENT_PREC1`~~ | ~~Channel value unit.~~ Available in Radio settings. (2.0.0+)  |
 | `DEBUG`                | `NO`/`YES`                           | Enable DEBUG serial output |
 | `GVARS`                | `NO`/`YES`                           | Enable Global Variables    |
 | `HELI`                 | `NO`/`YES`                           | Enable Heli menu           |
