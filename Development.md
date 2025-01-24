@@ -27,7 +27,8 @@ ST-Link is not required, you can flash using DFU mode without any additional har
 | `HELI`                 | `NO`/`YES`                           | Enable Heli menu           |
 
 ## Compile
-`docker run --rm -it -e "BOARD_NAME=i6x" -e "CMAKE_FLAGS=PCB=I6X HELI=NO GVARS=YES PCBI6X_INAV=NO PCBI6X_ELRS=YES DEBUG=NO" -v ${PWD}:/opentx ajjjjjjjj/opentx-docker-i6x`
+
+`docker run --rm -it -e "BOARD_NAME=i6x" -e "CMAKE_FLAGS=PCB=I6X HELI=NO GVARS=YES PCBI6X_INAV=NO PCBI6X_ELRS=YES DFPLAYER=YES USB_MSD=YES USB_SERIAL=YES SBUS_TRAINER=YES TRANSLATIONS=EN DEBUG=NO" -v ${PWD}:/opentx ajjjjjjjj/opentx-docker-i6x`
 
 Images to use:
 
@@ -36,11 +37,11 @@ Images to use:
 `vitass/opentx-fw-build` - to compile older versions (1.8.0 and older) using GCC 4.7.
 
 ## Flash
-ST-Link: `sudo st-flash write <file_to_flash>.bin 0x08000000`
+ST-Link: `sudo st-flash write firmware.bin 0x08000000`
 
-STM32 USB DFU Mode: `dfu-util -a0 -s 0x08000000:leave -d 0483:df11 -D <file_to_flash>.bin`
+STM32 USB DFU Mode: `dfu-util -a0 -s 0x08000000:leave -d 0483:df11 -D firmware.bin`
 
-APM32 USB DFU Mode: `dfu-util -a0 -s 0x08000000:leave -d 314b:0106 -D <file_to_flash>.bin`
+APM32 USB DFU Mode: `dfu-util -a0 -s 0x08000000:leave -d 314b:0106 -D firmware.bin`
 
 ## Debug port
 Use USB Serial mode for debug log or AUX Serial port TX located at `PA9` PCB pad.
