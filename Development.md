@@ -28,13 +28,14 @@ ST-Link is not required, you can flash using DFU mode without any additional har
 
 ## Compile
 
+Example command:
+
 `docker run --rm -it -e "BOARD_NAME=i6x" -e "CMAKE_FLAGS=PCB=I6X HELI=NO GVARS=YES PCBI6X_INAV=NO PCBI6X_ELRS=YES DFPLAYER=YES USB_MSD=YES USB_SERIAL=YES SBUS_TRAINER=YES TRANSLATIONS=EN DEBUG=NO" -v ${PWD}:/opentx ajjjjjjjj/opentx-docker-i6x`
 
-Images to use:
+Docker images to use:
 
-`ajjjjjjjj/opentx-docker-i6x` - to compile using recent GCC version with LTO, this is current default.
-
-`vitass/opentx-fw-build` - to compile older versions (1.8.0 and older) using GCC 4.7.
+- `ajjjjjjjj/opentx-docker-i6x` - to compile using recent GCC version with LTO, this is current default.
+- `vitass/opentx-fw-build` - to compile older versions (1.8.0 and older) using GCC 4.7.
 
 ## Flash
 ST-Link: `sudo st-flash write firmware.bin 0x08000000`
