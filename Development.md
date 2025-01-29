@@ -69,7 +69,7 @@ PD4 | SPI2_MOSI (In) |
 PD11 | No useful AF |  
 PF9 | TIM15_CH1 | PPM IN
 PF10 | TIM15_CH2 | PPM OUT
-TXD4 | USART3/4_TX | AUX3 Serial TX - DFPlayer TX
+TXD4 | USART3/4_TX | AUX3 Serial TX - DFPlayer RX
 RXD4 | USART3/4_RX | AUX4 Serial RX - FS-HZCZ03-ADJ Gimbal TX
 
 ### DMA
