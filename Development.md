@@ -1,9 +1,3 @@
-## ST-Link pinout 
-
-ST-Link is not required, you can flash using DFU mode without any additional hardware.
-
-![ST-Link pinout](https://raw.githubusercontent.com/OpenI6X/opentx/master/doc/flysky/flysky-i6x%20st-link%20pinout%20small.png)
-
 ## Selected build time options
 
 | Option                 | Values                               | Description                                                               |
@@ -38,6 +32,9 @@ Docker images:
 - `vitass/opentx-fw-build` - to compile older versions (1.8.0 and older) using GCC 4.7.
 
 ## Flash
+
+ST-Link is not required, you can flash using DFU mode without any additional hardware, but here is the [ST-Link pinout](https://raw.githubusercontent.com/OpenI6X/opentx/master/doc/flysky/flysky-i6x%20st-link%20pinout%20small.png).
+
 ST-Link: `sudo st-flash write firmware.bin 0x08000000`
 
 STM32 USB DFU Mode: `dfu-util -a0 -s 0x08000000:leave -d 0483:df11 -D firmware.bin`
