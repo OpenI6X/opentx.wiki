@@ -6,7 +6,7 @@
 | `FLYSKY_GIMBAL`        | `NO`/`YES`                           | Enable FlySky [FS-HZCZ03-ADJ](https://www.flysky-cn.com/hzczspecifications) gimbal support (1.11.0+)         |
 | `PCBI6X_ELRS`          | `NO`/`YES`                           | Enable ExpressLRS/CRSF configuration tool (LUA alternative)                          |
 | `PCBI6X_INAV`          | `NO`/`YES`                           | Enable INAV Lite radar screen |                                        
-| `PCBI6X_HELLO`          | `NO`/`YES`                          | Example "Hello World" radio tool to help interested programmers to create their own |
+| `PCBI6X_HELLO`          | `NO`/`YES`                          | Example "Hello World" radio tool to help developers to create their own |
 | `USB_SERIAL`      | `NO`/`YES`                           | Enable USB Serial modes - Telemetry mirror or debug in `DEBUG` build. |
 | `USB_MSD`       | `NO`/`YES`                           | Enable USB Mass Storage mode. |
 | `AFHDS2A_LQI_CH`       | 1-17                                 | Injects RSSI at channel, disabled by default                                |
@@ -60,7 +60,7 @@ PA15 | USART2_RX | CRSF/Telemetry RX (CRSF_FULLDUPLEX mode)
 PC9 | TIM3_CH4 | Backlight PWM
 PC12 | No useful AF | 
 PC13 | No AF | EXTMODULE Power switch
-PC14 | No AF | DFPLAYER BUSY
+PC14 | No AF | DFPlayer BUSY
 PC15 | No AF | 
 PD0 | SPI2_NSS (Slave select) |  
 PD1 | SPI2_SCK (Clock) |  
