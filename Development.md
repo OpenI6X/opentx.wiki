@@ -10,8 +10,8 @@
 | `USB_SERIAL`      | `NO`/`YES`                           | Enable USB Serial modes - Telemetry mirror or debug in `DEBUG` build. |
 | `USB_MSD`       | `NO`/`YES`                           | Enable USB Mass Storage mode. |
 | `AFHDS2A_LQI_CH`       | 1-17                                 | Injects RSSI at channel, disabled by default                                |
-| `SBUS_TRAINER`       | `NO`/`YES`                 | Enable SBUS Trainer mode and trainer connected/disconnected sounds. (1.13.0+) |
-| `CRSF_FULLDUPLEX` | `NO`/`YES`          | Enable CRSF full duplex mode with RX pin at `PA15` pad. Removes inversion. Use with i.e.: ELRS RX as TX configuration. (1.13.0+)  |
+| `SBUS_TRAINER`       | `NO`/`YES`                 | Enable SBUS Trainer mode and trainer connected/disconnected sounds. (2.0.0+) |
+| `CRSF_FULLDUPLEX` | `NO`/`YES`          | Enable CRSF full duplex mode with RX pin at `PA15` pad. Removes inversion. Use with i.e.: ELRS RX as TX configuration. (2.0.0+)  |
 | `CRSF_EXTENDED_TYPES` | `NO`/`YES`          | Enable CRSF configuration parameters `STRING` and `FLOAT` types support.      |
 | `FAKE_RSSI`            | `NO`/`YES`                           | Converts TRSS to RSSI data for receivers not sending RSSI.  |
 | `EXTPWR_INVERT`        | `NO`/`YES`                           | Invert ext module power pin `PC13` to allow use of P-MOSFET. (1.12.0+) |
