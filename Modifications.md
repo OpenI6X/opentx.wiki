@@ -26,6 +26,10 @@ Connection:
 ```
 TX2 <----> S.Port
 GND <----> GND
+
+or for `CRSF_FULLDUPLEX` build:
+TX2 <----> Module RX
+PA15 <----> Module TX
 ```
 ExpressLRS elrsV3.lua equivalent is build in, no need to copy it to the radio. It can be used to configure both ExpressLRS and Crossfire modules.
 
