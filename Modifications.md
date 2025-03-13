@@ -4,6 +4,7 @@
 - [Adjustable backlight level](#adjustable-backlight-level)
 - [DFPlayer - Voice annoucements](#dfplayer)
 - [FlySky FS-HZCZ03-ADJ Gimbal](#flysky-fs-hzcz03-adj-gimbal)
+- [External module power](#external-module-power)
 
 ## All optional hardware connections
 
@@ -86,3 +87,11 @@ GND  <----> GND
 ```
 See also: https://github.com/EdgeTX/edgetx/wiki/Flysky-Hall-Sticks-Mod
 
+## External module power
+
+External module power can be controlled using `PC13` pad, so the module is automatically turned on or off depending on module state.
+If your module have power enable pin (like with ELRS DIY TX) then you can wire `PC13` directly to this pin, if you need this signal to be inverted, you need build with `EXTPWR_INVERT=YES`.
+
+Diagram below shows example circuit of switch for module driven by `PC13` pad state:
+
+![extmod_power](https://github.com/OpenI6X/opentx/raw/master/doc/flysky/extmod_power_circuit.png?raw=true)
