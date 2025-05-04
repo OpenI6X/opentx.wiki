@@ -13,7 +13,7 @@
 | `SBUS_TRAINER`       | `NO`/`YES`                 | Enable SBUS Trainer mode and trainer connected/disconnected sounds. (2.0.0+) |
 | `CRSF_FULLDUPLEX` | `NO`/`YES`          | Enable CRSF full duplex mode with RX pin at `PA15` pad. Removes inversion. Use with i.e.: ELRS RX as TX configuration. (2.0.0+)  |
 | `CRSF_EXTENDED_TYPES` | `NO`/`YES`          | Enable CRSF configuration parameters `STRING` and `FLOAT` types support.      |
-| `FAKE_RSSI`            | `NO`/`YES`                           | Converts TRSS to RSSI data for receivers not sending RSSI.  |
+| `FAKE_RSSI`            | `NO`/`YES`                           | AFHDS2A: Converts TRSS to RSSI data for receivers not sending RSSI.  |
 | `EXTPWR_INVERT`        | `NO`/`YES`                           | Invert ext module power pin `PC13` to allow use of P-MOSFET. (1.12.0+) |
 | `MENU_DIAG_ANAS_KEYS` | `NO`/`YES` | Enable Keys and analogs diagnostics screens |
 | `DEBUG`                | `NO`/`YES`                           | Enable DEBUG serial output |
