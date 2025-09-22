@@ -4,6 +4,7 @@
 - [Adjustable backlight level](#adjustable-backlight-level)
 - [DFPlayer - Voice annoucements](#dfplayer)
 - [FlySky FS-HZCZ03-ADJ Gimbal](#flysky-fs-hzcz03-adj-gimbal)
+- [Stick axis inversion for Hall Gimbal](#stick-axis-inversion-for-hall-gimbal-mod)
 - [External module power](#external-module-power)
 
 ## All optional hardware connections
@@ -86,6 +87,21 @@ RXD4 <----> FS-HZCZ03-ADJ Gimbal TX
 GND  <----> GND
 ```
 See also: https://github.com/EdgeTX/edgetx/wiki/Flysky-Hall-Sticks-Mod
+
+## Stick Axis Inversion for HALL Gimbal Mod
+You can invert individual stick axes during build using the following flags:
+
+- `INVERT_GIMBAL_CH1=YES` → invert Aileron
+- `INVERT_GIMBAL_CH2=YES` → invert Elevator
+- `INVERT_GIMBAL_CH3=YES` → invert Throttle
+- `INVERT_GIMBAL_CH4=YES` → invert Rudder
+
+**Example inverting channel 1 and 3:**
+```bash
+docker run --rm -it -e "BOARD_NAME=i6x" -e "CMAKE_FLAGS=PCB=I6X HELI=NO GVARS=YES PCBI6X_INAV=NO
+PCBI6X_ELRS=YES DFPLAYER=YES USB_MSD=YES USB_SERIAL=YES SBUS_TRAINER=YES TRANSLATIONS=EN DEBUG=NO
+INVERT_GIMBAL_CH1=YES INVERT_GIMBAL_CH3=YES" -v ${PWD}:/opentx ajjjjjjjj/opentx-docker-i6x
+```
 
 ## External module power
 
