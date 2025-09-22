@@ -4,7 +4,11 @@
 |------------------------|--------------------------------------|---------------------------------------------------------------------------|
 | `DFPLAYER`             | `NO`/`YES`                           | Enable DFPlayer Voice support (1.11.0+)                                    |
 | `FLYSKY_GIMBAL`        | `NO`/`YES`                           | Enable FlySky [FS-HZCZ03-ADJ](https://www.flysky-cn.com/hzczspecifications) gimbal support (1.11.0+)         |
-| `PCBI6X_ELRS`          | `NO`/`YES`                           | Enable ExpressLRS/CRSF configuration tool (LUA alternative)                          |
+| `INVERT_GIMBAL_CH1`          | `NO`/`YES`                           | Invert Gimbal CH1 axis           |
+| `INVERT_GIMBAL_CH2`          | `NO`/`YES`                           | Invert Gimbal CH2 axis          |
+| `INVERT_GIMBAL_CH3`          | `NO`/`YES`                           | Invert Gimbal CH3 axis           |
+| `INVERT_GIMBAL_CH4`          | `NO`/`YES`                           | Invert Gimbal CH4 axis          |
+| `PCBI6X_ELRS`          | `NO`/`YES`                           | Enable ExpressLRS/CRSF configuration tool (LUA alternative)            |
 | `PCBI6X_INAV`          | `NO`/`YES`                           | Enable INAV Lite radar screen |                                        
 | `PCBI6X_HELLO`          | `NO`/`YES`                          | Example "Hello World" radio tool to help developers to create their own |
 | `USB_SERIAL`      | `NO`/`YES`                           | Enable USB Serial modes - Telemetry mirror or debug in `DEBUG` build. |
