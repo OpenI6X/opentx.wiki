@@ -49,6 +49,7 @@ Adjust backlight level in Radio setup menu.
 ## DFPlayer
 
 Adds voice announcements capability.<br>
+Enables Special Function Volume.<br>
 Requires copying soundpack files directly to SDCard root catalog, sorted by filenames order. Numeric index in front of filenames is to maintain proper files order. 
 
 You can add 9 custom sounds under names:
