@@ -3,6 +3,10 @@
 
 Note that you cannot use the Flysky updater for this task. The easiest way to flash the radio is by means of the DFU bootloader, embedded in the microprocessor. This method doesn't need additional hardware.
 
+## Backup original firmware
+
+`dfu-util -s 0x08000000:leave -a 0 -U backup.bin`
+
 ## First time DFU (coming from original firmware)
 
 To enter DFU mode for the first time you will need to open the radio and jump two pads labeled R53:
