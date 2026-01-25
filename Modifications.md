@@ -18,6 +18,8 @@
 | `PA9`      | AUX Serial port TX - Telemetry mirror                         |
 | `PA10`     | AUX Serial port RX - SBUS Trainer                             |
 | `PC13`     | External module power control (was `PC9` up to OpenI6X 1.5.0) |
+| `PC12`     | Switch SE                                                  |
+| `PC15`     | Switch SF                                                  |
 | `PC14`     | DFPlayer `BUSY`                                               |
 | `TXD4`     | DFPlayer `RX`                                                 |
 | `RXD4`     | FS-HZCZ03-ADJ Gimbal `TX`                                     |
