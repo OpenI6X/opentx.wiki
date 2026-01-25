@@ -1,6 +1,7 @@
 ## Table of contents
 - [All optional hardware connections](#all-optional-hardware-connections)
 - [S.Port - ExpressLRS/Crossfire](#ExpressLRSCrossfire)
+- [Additional SE & SF switches](#additional-se--sf-switches)
 - [Adjustable backlight level](#adjustable-backlight-level)
 - [DFPlayer - Voice annoucements](#dfplayer)
 - [FlySky FS-HZCZ03-ADJ Gimbal](#flysky-fs-hzcz03-adj-gimbal)
@@ -10,7 +11,7 @@
 ## All optional hardware connections
 
 ![hw](https://github.com/OpenI6X/opentx/raw/master/doc/flysky/openi6x_hardware.jpeg?raw=true)
-| PCB Pad    | Function                                                      |
+| Flysky I6X PCB Pad    | Function                                                      |
 |------------|---------------------------------------------------------------|
 | `TX2`      | S.Port (CRSF) - required to connect ExpressLRS/Crossfire module |
 | `PA15`     | S.Port (CRSF) RX - only for `CRSF_FULLDUPLEX` enabled builds  |
@@ -29,7 +30,7 @@ Connection:
 TX2 <----> S.Port
 GND <----> GND
 
-or for `CRSF_FULLDUPLEX` build:
+or for "RX as TX" ExpressLRS devices - `CRSF_FULLDUPLEX` build:
 TX2  <----> Module RX
 PA15 <----> Module TX
 GND  <----> GND
@@ -37,6 +38,18 @@ GND  <----> GND
 ExpressLRS elrsV3.lua equivalent is build in, no need to copy it to the radio. It can be used to configure both ExpressLRS and Crossfire modules.
 
 To adjust port baudrate go to: `Radio Settings -> Hardware -> Baudrate`. Test available speeds and see which one works best with your module.
+
+
+## Additional SE & SF switches
+
+You can add 2 additional 2 position switches. Those can not be used as 3 pos as SA, SB, SC and SD can.
+One side of switch should be connected to `GND`, other as in table below:
+
+| Switch | PCB Pad |
+|----|-----|
+| SE | PC12 |
+| SF | PC15 |
+
 
 ## Adjustable backlight level
 
