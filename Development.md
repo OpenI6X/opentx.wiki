@@ -62,10 +62,10 @@ PB9 | TIM17_CH1, I2C1_SDA
 TX2 (PD5) | USART2_TX | CRSF/Telemetry TX
 PA15 | USART2_RX | CRSF/Telemetry RX (CRSF_FULLDUPLEX mode)
 PC9 | TIM3_CH4 | Backlight PWM
-PC12 | No useful AF | 
+PC12 | No useful AF | Extra switch SE
 PC13 | No AF | EXTMODULE Power switch
 PC14 | No AF | DFPlayer BUSY
-PC15 | No AF | 
+PC15 | No AF | Extra switch SF
 PD0 | SPI2_NSS (Slave select) |  
 PD1 | SPI2_SCK (Clock) |  
 PD3 | SPI2_MISO (Out) |  
