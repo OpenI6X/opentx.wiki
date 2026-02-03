@@ -2,11 +2,11 @@
 
 | Button | Function                                                                                           |
 | --- |----------------------------------------------------------------------------------------------------|
-| **[UP]**     | Move up, scroll values.<br>Long press on the main screen to go to Statistics screen.                                        |                              
-| **[DOWN]**   | Move down, scroll values.<br>Long press on the main screen to show Telemetry screens.                                       |                                  
-| **[OK]**     | Accept, select option. <br>Short press on main screen to show Popup menu. <br>Long press on main screen to go to Models menu.<br>Long press on source field to bring Source Select popup.    |
-| **[CANCEL]** | Return, back, cancel.<br>Long press in ExpressLRS menu to exit it.                                                             |                      
-| **[BIND]**   | Scroll pages right or left (long press), go right in a line.<br>Long press on the main screen to go to Radio Settings menu. |
+| **`UP`**     | Move up, scroll values.<br>Long press on the main screen to go to Statistics screen.                                        |                              
+| **`DOWN`**   | Move down, scroll values.<br>Long press on the main screen to show Telemetry screens.                                       |                                  
+| **`OK`**     | Accept, select option. <br>Short press on main screen to show Popup menu. <br>Long press on main screen to go to Models menu.<br>Long press on source field to bring Source Select popup.    |
+| **`CANCEL`** | Return, back, cancel.<br>Long press in ExpressLRS menu to exit it.                                                             |                      
+| **`BIND`**   | Scroll pages right or left (long press), go right in a line.<br>Long press on the main screen to go to Radio Settings menu. |
 
 ## DFU Mode
 
