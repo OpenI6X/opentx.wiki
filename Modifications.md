@@ -3,7 +3,7 @@
 - [S.Port - ExpressLRS/Crossfire](#ExpressLRSCrossfire)
 - [Additional SE & SF switches](#additional-se--sf-switches)
 - [Adjustable backlight level](#adjustable-backlight-level)
-- [DFPlayer - Voice annoucements](#dfplayer)
+- [DFPlayer - Voice annoucements](#dfplayer---voice-annoucements)
 - [FlySky FS-HZCZ03-ADJ Gimbal](#flysky-fs-hzcz03-adj-gimbal)
 - [Stick axis inversion for Hall Gimbal](#stick-axis-inversion-for-hall-gimbal-mod)
 - [External module power](#external-module-power)
@@ -61,7 +61,7 @@ Adjust backlight level in Radio setup menu.
 ![hw](https://github.com/OpenI6X/opentx/raw/master/doc/flysky/backlight_mod.jpg?raw=true)
 
 
-## DFPlayer
+## DFPlayer - Voice annoucements
 
 Adds voice announcements capability.<br>
 Enables Special Function Volume.<br>
