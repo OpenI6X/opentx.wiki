@@ -92,7 +92,8 @@ Tested DFPlayers:
 Model | Status | Notes / Reason
 -- | -- | --
 AB22A795251 | OK |  
-AB23A797393 | OK |  
+AB23A797393 | OK |  
+YX5200 | OK |  
 GD3200D | OK |  
 GD3200A/B | Not recommended | Laggy, too slow to set volume at boot
 MH2024K-24SS | Not recommended | Laggy (~650 ms delay), cannot keep up with timer countdown
