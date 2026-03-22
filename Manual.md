@@ -5,12 +5,12 @@
 | **`UP`**     | Move up, scroll values.<br>Long press on the main screen to go to Statistics screen.                                        |                              
 | **`DOWN`**   | Move down, scroll values.<br>Long press on the main screen to show Telemetry screens.                                       |                                  
 | **`OK`**     | Accept, select option. <br>Short press on main screen to show Popup menu. <br>Long press on main screen to go to Models menu.<br>Long press on source field to bring Source Select popup.    |
-| **`CANCEL`** | Return, back, cancel.<br>Long press in ExpressLRS menu to exit it.                                                             |                      
-| **`BIND`**   | Scroll pages right or left (long press).<br>Go right in a line.<br>Long press on the main screen to go to Radio Settings menu.<br>Log press in text input to convert between lower case and upper case letters. |
+| **`CANCEL`** | Return, back, cancel.<br>Long press in ExpressLRS menu to exit.                                                             |                      
+| **`BIND`**   | Scroll pages right or left (long press).<br>Go right in a line.<br>Long press on the main screen to go to Radio Settings menu.<br>Long press in text input to convert between lower case and upper case letters. |
 
-## DFU Mode
+## DFU Mode (Firmware update mode)
 
-Turn off the radio transmitter. Push both the two inner horizontal trim buttons together and power on the radio.
+How to boot info firmware update mode: Push both the two inner horizontal trim buttons together and power on the radio at the same time.
 
 ## Shutdown
 
