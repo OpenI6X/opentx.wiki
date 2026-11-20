@@ -3,7 +3,7 @@
 | Option                 | Values                               | Description                                                               |
 |------------------------|--------------------------------------|---------------------------------------------------------------------------|
 | `DFPLAYER`             | `NO`/`YES`                           | Enable DFPlayer Voice support (1.11.0+)                                    |
-| `FLYSKY_GIMBAL`        | `NO`/`YES`                           | Enable FlySky [FS-HZCZ03-ADJ](https://www.flysky-cn.com/hzczspecifications) gimbal support (1.11.0+)         |
+| `FLYSKY_GIMBAL`        | `NO`/`YES`                           | Enable FlySky Serial (i.e. [FS-HZCZ03-ADJ](https://www.flysky-cn.com/hzczspecifications)) gimbal support (1.11.0+)         |
 | `INVERT_GIMBAL_CH1`          | `NO`/`YES`                           | Invert Gimbal CH1 axis           |
 | `INVERT_GIMBAL_CH2`          | `NO`/`YES`                           | Invert Gimbal CH2 axis          |
 | `INVERT_GIMBAL_CH3`          | `NO`/`YES`                           | Invert Gimbal CH3 axis           |
